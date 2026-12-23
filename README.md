@@ -39,6 +39,6 @@ Untuk membuat single-file portable `.exe`:
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=none -p:DebugSymbols=false -o publish
 ```
 
-## Privasi
+## Lisensi
 
-Semua pemeriksaan dan perbaikan file Excel berjalan 100% lokal di komputer. Tidak ada isi file yang dikirim ke internet. Koneksi internet hanya dipakai untuk mengecek apakah ada rilis versi baru di GitHub.
+Lihat [LICENSE](LICENSE) (MITNC-1.0).
